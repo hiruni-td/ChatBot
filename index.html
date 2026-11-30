@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My ChatBot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="app">
+    <header>
+
+      <div class="title">
+        <h1>My ChatBot </h1>
+        <small>Always here to help</small>
+      </div>
+      <button class="icon-btn" id="newBtn" title="New chat"> <span class="lbl">New chat</span></button>
+      <button class="icon-btn" id="themeBtn" title="Toggle theme">🌙</button>
+    </header>
+
+    <div id="chat"></div>
+
+    <footer>
+      <div class="inputbar">
+        <textarea id="input" rows="1" placeholder="Type your message..."></textarea>
+        <button id="sendBtn" title="Send">➤</button>
+      </div>
+      <div class="hint">Enter = send · Shift+Enter = new line</div>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+
+
+
+
+</body>
+
+</html>
