@@ -287,7 +287,7 @@ sendBtn.addEventListener("click", () => {
   else sendMessage();
 });
 
-// copy button inside code blocks
+
 chatEl.addEventListener("click", (e) => {
   const btn = e.target.closest("button[data-copy]");
   if (btn) copyText(btn.closest(".codeblock").querySelector("code").textContent);
